@@ -35,18 +35,27 @@ O **Zelo** automatiza a triagem, priorização e acompanhamento de demandas pred
 
 ## Equipe e Revisão
 
-Projeto desenvolvido durante o bootcamp **Orion AI Engineering (New Rizon)**:
+Projeto de aprendizagem desenvolvido durante o **Bootcamp Orion AI Engineering 2026**, promovido pela New Rizon. Não se trata de um produto ou trabalho da empresa.
 
-**Squad BugBusters**
-- **Rayssa Gabrielle** — Product Builder
-- **Erika Sayuri** — AI Engineer
-- **Gremis Tovar** — AI Engineer
-- **Rafael Montreuil** — AI Engineer
-- **Sueli da Hora** — AI Engineer
+### Squad BugBusters
 
-**Colaboração pontual (Sprints 1 e 2)**
-- **Wendell Barbosa Costa** — AI Engineer
+| Pessoa | Papel |
+| --- | --- |
+| **Rayssa Gabrielle** | Product Builder |
+| **Erika Sayuri** | AI Engineer |
+| **Gremis Tovar** | AI Engineer |
+| **Rafael Montreuil** | AI Engineer |
+| **Sueli da Hora** | AI Engineer |
 
-**New Rizon · Bootcamp Orion**
-* **Alan Rocha** — Mentoria e Revisão Técnica
-* **Daniela Losekan** — Mentoria e Revisão Técnica
+### Colaboração pontual (Sprints 1 e 2)
+
+| Pessoa | Papel |
+| --- | --- |
+| **Wendell Barbosa Costa** | AI Engineer |
+
+### Mentoria e Revisão Técnica · Bootcamp Orion 2026 (New Rizon)
+
+| Pessoa | Papel |
+| --- | --- |
+| **Alan Rocha** | Mentor |
+| **Daniela Losekan** | Mentora |

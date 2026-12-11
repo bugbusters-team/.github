@@ -1,6 +1,10 @@
-# BugBusters Team · Projeto Zelo
-
-**Gestão inteligente de manutenção e ocorrências condominiais** — do chamado do morador no WhatsApp até a comprovação fotográfica e auditoria do síndico.
+<div align="center">
+  <img src="./logo-zelo.png" alt="Logo Zelo" height="56" />
+  <h1>BugBusters Team · Projeto Zelo</h1>
+  <p>
+    <strong>Gestão inteligente de manutenção e ocorrências condominiais</strong> — do chamado do morador no WhatsApp até a comprovação fotográfica e auditoria do síndico.
+  </p>
+</div>
 
 ---
 
@@ -19,8 +23,14 @@ O **Zelo** automatiza a triagem, priorização e acompanhamento de demandas pred
 
 | Repositório | Descrição | Stack Principal |
 | :--- | :--- | :--- |
-| [**`zelo-backend`**](https://github.com/bugbusters-team/zelo-backend) | API REST, motor de triagem com IA, webhook WhatsApp, controle de turnos, links assinados e geração de PDFs. | Python, FastAPI, PostgreSQL, LangGraph, Evolution API |
+| [**`zelo-backend`**](https://github.com/bugbusters-team/zelo-backend) | API REST, motor de triagem com IA, webhook WhatsApp, controle de turnos, links assinados e geração de PDFs. | Python 3.12+, FastAPI, PostgreSQL (`psycopg`), Groq / OpenAI / Gemini / OpenRouter, Evolution API, ReportLab |
 | [**`zelo-frontend`**](https://github.com/bugbusters-team/zelo-frontend) | Interface web responsiva com painéis do Síndico, Zelador e Morador autenticados via cookie `HttpOnly`. | Next.js 16 (App Router), React 19, TypeScript, HeroUI, Tailwind CSS 4 |
+
+### Atalhos Rápidos
+
+- [**Arquitetura e Fluxos**](https://github.com/bugbusters-team/zelo-backend/blob/develop/docs/arquitetura.md)
+- [**Guia de Implantação do Piloto**](https://github.com/bugbusters-team/zelo-backend/blob/develop/docs/guia-piloto.md)
+- [**Guia de Contribuição**](https://github.com/bugbusters-team/zelo-backend/blob/develop/CONTRIBUTING.md)
 
 ---
 
@@ -29,14 +39,14 @@ O **Zelo** automatiza a triagem, priorização e acompanhamento de demandas pred
 Projeto desenvolvido durante o bootcamp **Orion AI Engineering (New Rizon)**:
 
 **Squad BugBusters**
-- **Erika Sayuri**
-- **Gremis Tovar**
-- **Rafael Montreuil**
-- **Rayssa Gabrielle**
-- **Sueli da Hora**
+- **Rayssa Gabrielle** — Product Builder
+- **Erika Sayuri** — AI Engineer
+- **Gremis Tovar** — AI Engineer
+- **Rafael Montreuil** — AI Engineer
+- **Sueli da Hora** — AI Engineer
 
 **Colaboração pontual (Sprints 1 e 2)**
-- **Wendel**
+- **Wendell Barbosa Costa** — AI Engineer
 
 **Mentoria e Revisão Técnica**
 - **Alan Rocha**

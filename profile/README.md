@@ -47,6 +47,6 @@ Projeto desenvolvido durante o bootcamp **Orion AI Engineering (New Rizon)**:
 **Colaboração pontual (Sprints 1 e 2)**
 - **Wendell Barbosa Costa** — AI Engineer
 
-**Mentoria e Revisão Técnica**
-- **Alan Rocha**
-- **Daniela Losekan**
+**New Rizon · Bootcamp Orion**
+* **Alan Rocha** — Mentoria e Revisão Técnica
+* **Daniela Losekan** — Mentoria e Revisão Técnica

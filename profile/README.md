@@ -1,8 +1,7 @@
 <div align="center">
   <img src="./logo-zelo.png" alt="Logo Zelo" height="56" />
-  <h1>BugBusters Team · Projeto Zelo</h1>
   <p>
-    <strong>Gestão inteligente de manutenção e ocorrências condominiais</strong> — do chamado do morador no WhatsApp até a comprovação fotográfica e auditoria do síndico.
+    <strong>Gestão inteligente de manutenção e ocorrências condominiais via WhatsApp e web.</strong>
   </p>
 </div>
 
